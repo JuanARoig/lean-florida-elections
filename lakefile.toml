@@ -1,0 +1,21 @@
+name = "florida-elections"
+version = "0.1.0"
+license = "LicenseRef-MITNC-1.0"
+defaultTargets = ["Florida", "recount"]
+testDriver = "Tests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "Florida"
+roots = ["Thresholds", "Recounts", "Review", "Florida", "Examples"]
+
+[[lean_exe]]
+name = "recount"
+root = "Main"
+
+[[lean_exe]]
+name = "Tests"
+root = "Tests"
